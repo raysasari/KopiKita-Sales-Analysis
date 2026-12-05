@@ -1,5 +1,5 @@
 
-# KopiKita Sales Analysis
+# KopiKita Sales Analysis 
 
 ## Project Overview
 This project analyzes KopiKita's sales performance from September 2025 to August 2026 using Tableau.
@@ -13,10 +13,6 @@ Transactions increased after the promotion started, but revenue did not grow pro
 
 ## Dashboard
 [View KopiKita Dashboard](https://tinyurl.com/KopiKitaSalesAnalysis) 
-
-## Dashboard
-
-[View KopiKita Dashboard](LINK-TINYURL-KAMU)
 
 ### Dashboard Preview
 
@@ -40,4 +36,4 @@ Transactions increased after the promotion started, but revenue did not grow pro
 - Encourage additional purchases to increase average ticket.
 
 ## Author
-Raysa Sari Dewi 
+Raysa Sari Dewi

@@ -12,7 +12,21 @@ Transactions increased after the promotion started, but revenue did not grow pro
 - Microsoft Excel
 
 ## Dashboard
-[View KopiKita Dashboard](https://tinyurl.com/KopiKitaSalesAnalysis)
+[View KopiKita Dashboard](https://tinyurl.com/KopiKitaSalesAnalysis) 
+
+## Dashboard
+
+[View KopiKita Dashboard](LINK-TINYURL-KAMU)
+
+### Dashboard Preview
+
+![Dashboard 1](dashboard1.jpg)
+
+![Dashboard 2](dashboard2.jpg)
+
+![Dashboard 3](dashboard3.jpg)
+
+![Dashboard 4](dashboard4.jpg) 
 
 ## Visualizations
 1. Transactions vs Revenue

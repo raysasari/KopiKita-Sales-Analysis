@@ -1,2 +1,29 @@
-# KopiKita-Sales-Analysis
-Sales and promotion performance analysis using Tableau
+
+# KopiKita Sales Analysis
+
+## Project Overview
+This project analyzes KopiKita's sales performance from September 2025 to August 2026 using Tableau.
+
+## Business Problem
+Transactions increased after the promotion started, but revenue did not grow proportionally. This project explores changes in average ticket and profit margin.
+
+## Tools
+- Tableau
+- Microsoft Excel
+
+## Dashboard
+[View KopiKita Dashboard](https://tinyurl.com/KopiKitaSalesAnalysis)
+
+## Visualizations
+1. Transactions vs Revenue
+2. Average Ticket
+3. Margin per Outlet
+4. Monthly Margin
+
+## Recommendations
+- Evaluate promotion prices and discounts.
+- Improve bundle combinations.
+- Encourage additional purchases to increase average ticket.
+
+## Author
+Raysa Sari Dewi 
